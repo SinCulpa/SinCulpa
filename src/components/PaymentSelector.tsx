@@ -3,7 +3,7 @@ import type { PaymentMethod } from '../types'
 import { useCartStore } from '../store/cartStore'
 
 const METHODS: PaymentMethod[] = ['Efectivo', 'Transferencia']
-const ALIAS = 'sinculpa.tandil'
+const ALIAS = 'sin.culpa.tandil'
 
 export function PaymentSelector() {
   const { paymentMethod, submitted, setPaymentMethod } = useCartStore()
@@ -51,7 +51,7 @@ export function PaymentSelector() {
         >
           <span className="text-base">🏦</span>
           <p className="text-xs text-[#6b5040] flex-1">
-            Alias <span className="font-semibold">{ALIAS}</span> a nombre de Candela Lopez Mezzas
+            Alias <span className="font-semibold">{ALIAS}</span> a nombre de Maria Julia Mezzas Vaamonde
           </p>
           <span className="text-xs font-semibold text-[#8a7560] whitespace-nowrap">
             {copied ? '✓ Copiado' : 'Copiar'}
