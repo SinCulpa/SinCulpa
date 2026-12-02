@@ -75,7 +75,7 @@ export function HeroCarousel() {
       {/* Image */}
       <img
         src={slide.image}
-        alt="Sin Culpa"
+        alt="Libre De Culpa"
         className="absolute inset-0 w-full h-full object-cover transition-opacity duration-500"
         style={{ opacity: animating ? 0 : 1 }}
       />

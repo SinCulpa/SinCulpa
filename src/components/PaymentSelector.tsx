@@ -3,7 +3,7 @@ import type { PaymentMethod } from '../types'
 import { useCartStore } from '../store/cartStore'
 
 const METHODS: PaymentMethod[] = ['Efectivo', 'Transferencia']
-const ALIAS = 'sin.culpa.tandil'
+const ALIAS = 'libredeculpa.tandil'
 
 export function PaymentSelector() {
   const { paymentMethod, submitted, setPaymentMethod } = useCartStore()

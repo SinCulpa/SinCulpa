@@ -39,12 +39,12 @@ export function Novedades() {
           <p className="text-[#9a8878] text-xs">
             Seguinos en{' '}
             <a
-              href="https://www.instagram.com/sinculpa_tandil/"
+              href="https://www.instagram.com/libredeculpa_tandil/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#6b5040] font-semibold hover:underline"
             >
-              @sinculpa_tandil
+              @libredeculpa_tandil
             </a>{' '}
             para enterarte primero
           </p>

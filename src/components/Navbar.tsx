@@ -12,12 +12,12 @@ export function Navbar() {
         <div className="flex items-center gap-3">
           <img
             src={logo}
-            alt="Sin Culpa"
+            alt="Libre De Culpa"
             className="h-10 w-10 rounded-full object-cover border-2 border-[#8a6e4b]"
           />
           <div>
             <span className="text-[#4a3728] font-bold text-lg tracking-tight leading-none block">
-              Sin Culpa
+              Libre De Culpa
             </span>
             <span className="text-[#8a7560] text-xs tracking-widest uppercase">
               postres artesanales

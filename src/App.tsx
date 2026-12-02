@@ -9,6 +9,7 @@ import { Navbar } from './components/Navbar'
 import { Footer } from './components/Footer'
 import { HeroCarousel } from './components/HeroCarousel'
 import { Novedades } from './components/Novedades'
+import { Reveal } from './components/Reveal'
 
 export default function App() {
   const items = useCartStore((s) => s.items)
@@ -31,8 +32,10 @@ export default function App() {
             Nuestros productos
           </h2>
           <div className="space-y-3">
-            {regularProducts.map((product) => (
-              <ProductCard key={product.id} product={product} />
+            {regularProducts.map((product, i) => (
+              <Reveal key={product.id} delay={(i % 3) * 100}>
+                <ProductCard product={product} />
+              </Reveal>
             ))}
           </div>
         </section>
@@ -43,8 +46,10 @@ export default function App() {
             Promociones / Combos
           </h2>
           <div className="space-y-3">
-            {promoProducts.map((product) => (
-              <ProductCard key={product.id} product={product} />
+            {promoProducts.map((product, i) => (
+              <Reveal key={product.id} delay={(i % 3) * 100}>
+                <ProductCard product={product} />
+              </Reveal>
             ))}
           </div>
         </section>
@@ -70,8 +75,9 @@ export default function App() {
         )}
 
         {/* Por qué elegirnos */}
+        <Reveal>
         <section className="bg-white/70 backdrop-blur-sm rounded-2xl border border-[#d4c9b0] p-5 shadow-sm">
-          <h2 className="text-[#4a3728] font-bold text-base mb-4">¿Por qué elegir Sin Culpa?</h2>
+          <h2 className="text-[#4a3728] font-bold text-base mb-4">¿Por qué elegir Libre De Culpa?</h2>
           <ul className="space-y-3">
             {[
               'Ingredientes más saludables',
@@ -89,9 +95,12 @@ export default function App() {
             ))}
           </ul>
         </section>
+        </Reveal>
 
         {/* Novedades */}
-        <Novedades />
+        <Reveal>
+          <Novedades />
+        </Reveal>
       </main>
 
       <Footer />

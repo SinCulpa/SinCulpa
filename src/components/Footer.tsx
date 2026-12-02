@@ -4,7 +4,7 @@ export function Footer() {
       <div className="max-w-2xl mx-auto px-4 py-8">
         {/* Top section */}
         <div className="text-center mb-6">
-          <p className="text-xl font-semibold tracking-wide mb-1">Sin Culpa 🌿</p>
+          <p className="text-xl font-semibold tracking-wide mb-1">Libre De Culpa 🌿</p>
           <p className="text-[#c9b99a] text-sm">
             Postres artesanales con ingredientes naturales y mucho amor
           </p>
@@ -30,7 +30,7 @@ export function Footer() {
           <span className="hidden sm:inline text-[#6b5040]">•</span>
 
           <a
-            href="https://www.instagram.com/sinculpa_tandil/"
+            href="https://www.instagram.com/libredeculpa_tandil/"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 hover:text-white transition-colors"
@@ -44,7 +44,7 @@ export function Footer() {
 
         {/* Bottom */}
         <p className="text-center text-[#7a6550] text-xs">
-          © {new Date().getFullYear()} Sin Culpa · Hecho con amor natural 🍃
+          © {new Date().getFullYear()} Libre De Culpa · Hecho con amor natural 🍃
         </p>
       </div>
     </footer>
