@@ -18,3 +18,20 @@
     transition: none;
   }
 }
+
+/* Badge giratorio del producto favorito */
+.favorito-spin {
+  animation: favorito-spin 14s linear infinite;
+}
+
+@keyframes favorito-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .favorito-spin {
+    animation: none;
+  }
+}

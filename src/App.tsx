@@ -10,6 +10,7 @@ import { Footer } from './components/Footer'
 import { HeroCarousel } from './components/HeroCarousel'
 import { Novedades } from './components/Novedades'
 import { Reveal } from './components/Reveal'
+import { Favorito } from './components/Favorito'
 
 export default function App() {
   const items = useCartStore((s) => s.items)
@@ -25,6 +26,11 @@ export default function App() {
 
         {/* Hero carousel */}
         <HeroCarousel />
+
+        {/* Producto favorito */}
+        <Reveal>
+          <Favorito />
+        </Reveal>
 
         {/* Products */}
         <section id="productos" style={{ scrollMarginTop: '70px' }}>
