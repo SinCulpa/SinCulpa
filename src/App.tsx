@@ -9,6 +9,7 @@ import { Navbar } from './components/Navbar'
 import { Footer } from './components/Footer'
 import { HeroCarousel } from './components/HeroCarousel'
 import { Novedades } from './components/Novedades'
+import { Locales } from './components/Locales'
 import { Reveal } from './components/Reveal'
 import { Favorito } from './components/Favorito'
 
@@ -101,6 +102,11 @@ export default function App() {
             ))}
           </ul>
         </section>
+        </Reveal>
+
+        {/* Locales */}
+        <Reveal>
+          <Locales />
         </Reveal>
 
         {/* Novedades */}
