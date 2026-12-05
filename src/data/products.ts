@@ -46,7 +46,7 @@ export const products: Product[] = [
     name: 'Snack energético',
     image: snackImg,
     description: '',
-    price: 1800,
+    price: 2200,
     badge: undefined,
     badgeColor: undefined,
   },
