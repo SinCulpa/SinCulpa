@@ -97,10 +97,10 @@ export const products: Product[] = [
   },
   {
     id: 'combo-snack-muffit',
-    name: 'Combo Snack + Muffit',
+    name: 'Combo 2 Snack + 2 Muffit',
     image: comboSnackMuffitImg,
-    description: '1 snack energético + 1 muffit a elección · precio especial',
-    price: 3000,
+    description: '2 snacks energéticos + 2 muffits a elección · precio especial',
+    price: 6000,
     badge: 'promo',
     badgeColor: 'green',
   },
