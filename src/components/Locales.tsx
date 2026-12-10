@@ -3,6 +3,7 @@ const locales = [
   { nombre: 'El Cimarrón', direccion: 'Av. Brasil 581', mapa: 'Av. Brasil 581, Tandil' },
   { nombre: 'Carnicería Alberdi', direccion: 'Esquina Alberdi y Pinto', mapa: 'Alberdi y Pinto, Tandil' },
   { nombre: 'Don Martin', direccion: 'Pinto 137', mapa: 'Pinto 137, Tandil' },
+  { nombre: 'Vitalcer', direccion: '9 de Julio 444', mapa: '9 de Julio 444, Tandil' },
 ]
 
 export function Locales() {
