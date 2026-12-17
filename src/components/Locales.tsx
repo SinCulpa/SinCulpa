@@ -2,8 +2,10 @@ const locales = [
   { nombre: 'Level 360', direccion: 'Alem 951', mapa: 'Alem 951, Tandil' },
   { nombre: 'El Cimarrón', direccion: 'Av. Brasil 581', mapa: 'Av. Brasil 581, Tandil' },
   { nombre: 'Carnicería Alberdi', direccion: 'Esquina Alberdi y Pinto', mapa: 'Alberdi y Pinto, Tandil' },
-  { nombre: 'Don Martin', direccion: 'Pinto 137', mapa: 'Pinto 137, Tandil' },
+  { nombre: 'Almacén Don Martin', direccion: 'Pinto 137', mapa: 'Pinto 137, Tandil' },
   { nombre: 'Vitalcer', direccion: '9 de Julio 444', mapa: '9 de Julio 444, Tandil' },
+  { nombre: 'La Despensa', direccion: 'Av. España 407', mapa: 'Av. España 407, Tandil' },
+  { nombre: 'La Moviola', direccion: 'Av. Bolívar 307', mapa: 'Av. Bolívar 307, Tandil' },
 ]
 
 export function Locales() {
