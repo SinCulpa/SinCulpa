@@ -1,6 +1,7 @@
 const locales = [
   { nombre: 'Level 360', direccion: 'Alem 951', mapa: 'Alem 951, Tandil' },
   { nombre: 'El Cimarrón', direccion: 'Av. Brasil 581', mapa: 'Av. Brasil 581, Tandil' },
+  { nombre: 'Epicúreo', direccion: 'Av. Don Bosco 536', mapa: 'Av. Don Bosco 536, Tandil' },
   { nombre: 'Carnicería Alberdi', direccion: 'Esquina Alberdi y Pinto', mapa: 'Alberdi y Pinto, Tandil' },
   { nombre: 'Almacén Don Martin', direccion: 'Pinto 137', mapa: 'Pinto 137, Tandil' },
   { nombre: 'Vitalcer', direccion: '9 de Julio 444', mapa: '9 de Julio 444, Tandil' },
